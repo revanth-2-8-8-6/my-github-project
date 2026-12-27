@@ -1,1 +1,1 @@
-Shared line: version from branch X.
+Shared line: resolved version from branches X and Y.
